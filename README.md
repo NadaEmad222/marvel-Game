@@ -1,6 +1,3 @@
-![alt text](https://github.com/NadaEmad222/marvel_Game/blob/main/Marvel-Wallpaper.jpg?raw=true)
-
-
 # Marvel Game
 
 This is a two-player game with the theme of Marvel Ultimate War in which each player chooses 3 champions and promotes one of the champions to be a leader. 
